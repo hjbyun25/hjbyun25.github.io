@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations · Byun et al. 2027</title>
+<meta name="citation_title" content="Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations">
+<meta name="citation_author" content="Byun, Hyunjung">
+<meta name="citation_author" content="Kim, Gun Il">
+<meta name="citation_author" content="Jang, Beakcheol">
+<meta name="citation_publication_date" content="2027">
+<meta name="citation_conference_title" content="Proceedings of the AAAI Conference on Artificial Intelligence">
+<meta name="citation_pdf_url" content="https://hjbyun25.github.io/papers/Byun_AAAI2027.pdf">
+<meta name="citation_abstract_html_url" content="https://hjbyun25.github.io/papers/byun2027aaai.html">
+<meta name="description" content="AAAI 2027 (to appear).">
+<style>
+:root{--bg:#fcfcfb;--fg:#1d1d1f;--muted:#5f6368;--link:#1a5fb4;--rule:#e3e3e0}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--fg:#ececec;--muted:#a0a0a5;--link:#8ab4f8;--rule:#2c2c30}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 16px 64px}h1{font-size:1.9rem;line-height:1.25;margin:0 0 4px}h2{font-size:1.1rem;margin:40px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.sub{color:var(--muted);margin:0 0 20px}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.pub{margin:0 0 22px}.pub .t{font-weight:600}.pub .a,.pub .v{color:var(--muted)}.pub .l a{margin-right:14px}
+.abs{text-align:left}@media (max-width:600px){h1{font-size:1.45rem}}.meta{color:var(--muted);margin:4px 0 16px}.links a{display:inline-block;margin:0 14px 8px 0;font-weight:600}
+.note{font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:32px;padding-top:12px}
+</style></head><body><main>
+<p class="sub"><a href="../">Hyunjung Byun</a></p>
+<h1>Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations</h1>
+<p class="meta">Hyunjung Byun, Gun Il Kim, Beakcheol Jang<br>AAAI 2027 (to appear)</p>
+<p class="links"><a href="Byun_AAAI2027.pdf">Paper (PDF)</a><a href="https://github.com/hjbyun25/prosodic-faithfulness-audit">Code and supplementary material</a></p>
+<h2>Abstract</h2><p class="abs">Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional delivery, responding when its pitch and energy are flattened, and reporting it are different things. Our matched audit compares text-only input, original audio, prosody-preserving resynthesis, and pitch- and energy-flattened resynthesis, with controls for resynthesis artifacts and label order. First, apparent reliance depends on these controls. Without them, all five main-audit models measured on CREMA-D appear to rely on pitch and energy. With them, only Kimi-Audio shows a reliable effect on both IEMOCAP and CREMA-D. Second, recognizing emotion in the voice does not imply responding to its pitch and energy. The Qwen models reach 0.78–0.92 same-text accuracy on RAVDESS yet barely respond to flattening. Third, explanations and measured sensitivity diverge in both directions. On 32–47% of utterances, the Qwen models cite vocal delivery where flattening barely changes their answer, while Kimi-Audio responds to flattening yet cites the voice in 3% of its explanations. Qwen2-Audio even cites intonation for audio whose pitch is flat. Across models, including three newer ones, citing the voice does not track the effect of flattening. These findings concern sensitivity to a pitch-and-energy intervention, not every prosodic cue. Explanations are claims to verify against matched interventions, not a record of the cues a model used.</p>
+<p class="note">Copyright © 2027, Association for the Advancement of Artificial Intelligence (www.aaai.org). All rights reserved.</p>
+</main></body></html>
